@@ -1,0 +1,14 @@
+import { initializeApp } from 'firebase/app';
+
+const firebaseConfig = {
+    apiKey: 'AIzaSyA0tM7wMtD38erKpsI-fVa-bUUSdit77yc',
+    authDomain: 'todos-b9ca4.firebaseapp.com',
+    projectId: 'todos-b9ca4',
+    storageBucket: 'todos-b9ca4.appspot.com',
+    messagingSenderId: '414230853156',
+    appId: '1:414230853156:web:26304173fface3cd218ab1',
+    databaseURL: 'https://todos-b9ca4-default-rtdb.europe-west1.firebasedatabase.app/'
+};
+
+const firebaseApp = initializeApp(firebaseConfig);
+export default firebaseApp;
